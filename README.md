@@ -1,4 +1,10 @@
-# vinext-starter
+# 谁最？
+
+**[打开游戏：shui-zui-party.wttwr.workers.dev](https://shui-zui-party.wttwr.workers.dev)**
+
+一款支持 2–5 人在线游玩的朋友聚会游戏，包含经典指人和喝酒模式。
+
+## Development
 
 A clean full-stack starter running on [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and Drizzle support.
 
